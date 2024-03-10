@@ -1,6 +1,6 @@
-# Makefile for source rpm: e-smith-viewlogfiles
+# Makefile for source rpm: smeserver-viewlogfiles
 # $Id: Makefile,v 1.1 2016/02/05 16:50:06 stephdl Exp $
-NAME := e-smith-viewlogfiles
+NAME := smeserver-viewlogfiles
 SPECFILE = $(firstword $(wildcard *.spec))
 
 define find-makefile-common

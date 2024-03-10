@@ -1,10 +1,10 @@
 # $Id: e-smith-viewlogfiles.spec,v 1.4 2021/01/05 21:25:18 jpp Exp $
 
 Summary: Web manager panel to provide view access to log files
-%define name e-smith-viewlogfiles
+%define name smeserver-viewlogfiles
 Name: %{name}
 %define version 2.6.0
-%define release 5
+%define release 6
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -22,6 +22,9 @@ Requires: perl(Time::TAI64)
 AutoReqProv: no
 
 %changelog
+* Mon Mar 11 2024 rename-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.6.0-6.sme
+- Rename to smeserver-viewlogfiles [SME: 12359]
+
 * Wed Jul 12 2023 cvs2git.sh aka Brian Read <brianr@koozali.org> 2.6.0-5.sme
 - Roll up patches and move to git repo [SME: 12338]
 
@@ -354,8 +357,9 @@ AutoReqProv: no
 - [0.0.1-01]
 - initial release
 
+Provides: e-smith-viewlogfiles
 %description
-Insert an e-smith-manager web panel to allow log files to be viewed.
+Insert an smeserver-manager web panel to allow log files to be viewed.
 
 %prep
 %setup
