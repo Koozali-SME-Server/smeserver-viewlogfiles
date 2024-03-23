@@ -4,25 +4,28 @@ Summary: Web manager panel to provide view access to log files
 %define name smeserver-viewlogfiles
 Name: %{name}
 %define version 11.0.0
-%define release 1
+%define release 2
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
 Group: Networking/Daemons
 Source: %{name}-%{version}.tar.xz
 BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
-BuildRequires: e-smith-devtools
+BuildRequires: smeserver-devtools
 BuildArchitectures: noarch
-Requires: e-smith-base
-Requires: e-smith-lib >= 1.13.1-58
+Requires: smeserver-base
+Requires: smeserver-lib >= 1.13.1-58
 Requires: perl
 Requires: perl(CGI::FormMagick)
-Requires: e-smith-formmagick >= 1.4.0-12
+Requires: smeserver-formmagick >= 1.4.0-12
 Requires: perl(Time::TAI64)
 Provides: e-smith-viewlogfiles
 AutoReqProv: no
 
 %changelog
+* Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-2.sme
+- Change Requires: e-smith- to Requires:smeserver-
+
 * Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-1.sme
 - Update Release and Version to base version and 1st release for SME11 [SME: 12518]
 - Move Provides: from after Changelog 
