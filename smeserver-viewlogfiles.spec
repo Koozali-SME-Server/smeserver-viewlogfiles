@@ -3,8 +3,8 @@
 Summary: Web manager panel to provide view access to log files
 %define name smeserver-viewlogfiles
 Name: %{name}
-%define version 2.6.0
-%define release 6
+%define version 11.0.0
+%define release 1
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -22,6 +22,9 @@ Requires: perl(Time::TAI64)
 AutoReqProv: no
 
 %changelog
+* Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-1.sme
+- Update Release and Version to base version and 1st release for SME11 [SME: 12518]
+
 * Mon Mar 11 2024 rename-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.6.0-6.sme
 - Rename to smeserver-viewlogfiles [SME: 12359]
 
