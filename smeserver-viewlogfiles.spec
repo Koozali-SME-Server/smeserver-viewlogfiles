@@ -4,7 +4,7 @@ Summary: Web manager panel to provide view access to log files
 %define name smeserver-viewlogfiles
 Name: %{name}
 %define version 11.0.0
-%define release 3
+%define release 4
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -23,6 +23,9 @@ Provides: e-smith-viewlogfiles
 AutoReqProv: no
 
 %changelog
+* Thu Apr 04 2024 Brian Read <brianr@koozali.org> 11.0.0-4.sme
+- Update spec file to create smeserver-package-update event[SME: 12579]
+
 * Thu Apr 04 2024 Brian Read <brianr@koozali.org> 11.0.0-3.sme
 - Set license file to GPL2.0  [SME: 12577]
 
@@ -373,7 +376,7 @@ Insert an smeserver-manager web panel to allow log files to be viewed.
 
 %prep
 %setup
-mkdir -p  root/etc/e-smith/events/e-smith-viewlogfiles-update
+mkdir -p  root/etc/e-smith/events/smeserver-viewlogfiles-update
 
 %build
 perl createlinks
