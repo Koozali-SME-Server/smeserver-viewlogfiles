@@ -2,4 +2,3 @@
 
 use esmith::Build::CreateLinks  qw(:all);
 
-panel_link("viewlogfiles", "manager");

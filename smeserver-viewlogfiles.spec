@@ -4,7 +4,7 @@ Summary: Web manager panel to provide view access to log files
 %define name smeserver-viewlogfiles
 Name: %{name}
 %define version 11.0.0
-%define release 5
+%define release 6
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -23,6 +23,9 @@ Provides: e-smith-viewlogfiles
 AutoReqProv: no
 
 %changelog
+* Wed Feb 25 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-6.sme
+- drop sm1 support [SME: 13328]
+
 * Wed Apr 17 2024 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-5.sme
 - rename update event
 
